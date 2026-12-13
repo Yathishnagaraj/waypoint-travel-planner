@@ -41,7 +41,6 @@ waypoint-travel-planner/
 │       └── js/app.js
 ├── tests/test_dashboard.py
 ├── .github/workflows/ci.yml
-├── .github/workflows/pages.yml
 ├── Dockerfile
 ├── compose.yaml
 ├── nginx.conf
